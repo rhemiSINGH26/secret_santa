@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+npm-debug.log*
+yarn-error.log*
+
+# Note: Only public/ folder is deployed (see render.yaml)
+# Other folders (src/, scripts/, etc.) are kept for reference but not deployed

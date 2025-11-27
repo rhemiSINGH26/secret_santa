@@ -1,0 +1,20 @@
+{
+  "event": {
+    "name": "Family Christmas 2025",
+    "date": "2025-12-24",
+    "budget": "$50",
+    "message": "Have fun and keep it a secret!"
+  },
+  "participants": [
+    { "name": "Alice",   "email": "alice@example.com",   "family": "F1" },
+    { "name": "Bob",     "email": "bob@example.com",     "family": "F1" },
+    { "name": "Carol",   "email": "carol@example.com",   "family": "F1" },
+    { "name": "Dave",    "email": "dave@example.com",    "family": "F1" },
+    { "name": "Eve",     "email": "eve@example.com",     "family": "F2" },
+    { "name": "Frank",   "email": "frank@example.com",   "family": "F2" },
+    { "name": "Grace",   "email": "grace@example.com",   "family": "F2" },
+    { "name": "Heidi",   "email": "heidi@example.com",   "family": "F3" },
+    { "name": "Ivan",    "email": "ivan@example.com",    "family": "F3" },
+    { "name": "Judy",    "email": "judy@example.com",    "family": "F3" }
+  ]
+}

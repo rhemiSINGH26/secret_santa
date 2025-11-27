@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secret Santa • Generator</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <style>body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <h1 class="title">Secret Santa • Generator</h1>
+      <p class="subtitle">Paste event + participants, then download assignments.json</p>
+      <textarea id="input" class="input" style="height:220px" placeholder='{
+  "event": {"name":"Family Christmas","date":"2025-12-24","budget":"$50","message":"Have fun!"},
+  "participants": [
+    {"name":"Alice","family":"F1","username":"alice","password":"alice123"},
+    {"name":"Bob","family":"F1","username":"bob","password":"bob123"}
+  ]
+}'></textarea>
+      <button id="generate" class="btn">Generate</button>
+      <pre id="output" style="white-space:pre-wrap;margin-top:12px"></pre>
+      <button id="download" class="btn" style="display:none">Download assignments.json</button>
+    </div>
+  </main>
+  <script type="module" src="./generator.js"></script>
+</body>
+</html>

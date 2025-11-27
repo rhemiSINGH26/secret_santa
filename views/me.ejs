@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= event?.name || 'Secret Santa' %> • Your Match</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <style>body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <div class="topbar">
+        <div class="brand"><%= event?.name || 'Secret Santa' %></div>
+        <a class="link" href="/logout">Logout</a>
+      </div>
+      <h1 class="title">Hi <%= me.name %>!</h1>
+      <p class="subtitle">Your Secret Santa recipient is:</p>
+      <div class="recipient">🎁 <%= recipient?.name %></div>
+      <% if (event?.budget) { %>
+        <p class="meta"><strong>Budget:</strong> <%= event.budget %></p>
+      <% } %>
+      <% if (event?.date) { %>
+        <p class="meta"><strong>Date:</strong> <%= event.date %></p>
+      <% } %>
+      <% if (event?.message) { %>
+        <p class="meta"><%= event.message %></p>
+      <% } %>
+      <p class="footnote">Please don’t share this page with others.</p>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "event": {
+    "name": "Family Christmas 2025",
+    "date": "2025-12-24",
+    "message": "Have fun and keep it a secret!"
+  },
+  "participants": [
+    { "name": "Robert",   "family": "F1", "username": "robert",   "password": "Robert2025!" },
+    { "name": "Freeda",   "family": "F1", "username": "freeda",   "password": "Freeda2025!" },
+    { "name": "Vachu",    "family": "F1", "username": "vachu",    "password": "Vachu2025!" },
+    { "name": "Rhemi",    "family": "F1", "username": "rhemi",    "password": "Rhemi2025!" },
+    { "name": "Deepa",    "family": "F2", "username": "deepa",    "password": "Deepa2025!" },
+    { "name": "Jebakumar","family": "F2", "username": "jebakumar","password": "Jebakumar2025!" },
+    { "name": "Jonah",    "family": "F2", "username": "jonah",    "password": "Jonah2025!" },
+    { "name": "Joshua",   "family": "F3", "username": "joshua",   "password": "Joshua2025!" },
+    { "name": "Nissy",    "family": "F3", "username": "nissy",    "password": "Nissy2025!" },
+    { "name": "Bryce",    "family": "F3", "username": "bryce",    "password": "Bryce2025!" }
+  ]
+}

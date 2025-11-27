@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Santa • Festive Reveal</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎅</text></svg>">
+</head>
+<body>
+  <!-- Background canvases -->
+  <canvas id="snow"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <!-- Music toggle button -->
+  <button class="music-btn" id="musicBtn" aria-label="Toggle Christmas Music" title="Toggle Music">🔇</button>
+
+  <!-- Audio element -->
+  <audio id="bgMusic" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-jinglebells.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="card">
+      <!-- Festive Header -->
+      <div class="festive-header">
+        <div class="ornament-line">
+          <span class="ornament">🎄</span>
+          <span class="ornament">🎁</span>
+          <span class="ornament">✨</span>
+        </div>
+        <div class="divider"></div>
+        <h1 class="title">Secret Santa</h1>
+        <p class="subtitle">Unwrap the Magic</p>
+      </div>
+
+      <!-- Error message -->
+      <div id="error" class="alert hidden"></div>
+
+      <!-- Login form -->
+      <form id="loginForm" class="form">
+        <div class="form-group">
+          <label class="label" for="username">Username</label>
+          <input 
+            class="input" 
+            type="text" 
+            id="username" 
+            placeholder="Enter your username"
+            autocomplete="username" 
+            required>
+        </div>
+        <div class="form-group">
+          <label class="label" for="password">Password</label>
+          <input 
+            class="input" 
+            type="password" 
+            id="password" 
+            placeholder="Enter your password"
+            autocomplete="current-password" 
+            required>
+        </div>
+        <button class="btn" type="submit">🎁 Reveal My Match</button>
+      </form>
+
+      <!-- Result (hidden initially) -->
+      <div id="result" class="hidden">
+        <div class="letter-reveal">
+          <span class="letter-seal">🎀</span>
+          <div class="letter-content" id="letterContent">
+            <!-- Letter content will be inserted here by JavaScript -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <p class="footnote">✨ Keep your match a secret! 🤫</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

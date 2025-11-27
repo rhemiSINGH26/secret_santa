@@ -1,0 +1,109 @@
+{
+  "event": {
+    "name": "Family Christmas 2025",
+    "date": "2025-12-24",
+    "message": "Have fun and keep it a secret!"
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Robert",
+      "family": "F1",
+      "username": "robert",
+      "salt": "eQxPKJj+f3TXJUm1fHzNyg==",
+      "iv": "h9peuwK92R/T+Zmf",
+      "ct": "2B2vEU3JQhx/8IL3EpAGzi2ShsCbiA==",
+      "iterations": 100000
+    },
+    {
+      "id": 2,
+      "name": "Freeda",
+      "family": "F1",
+      "username": "freeda",
+      "salt": "Ye9mKI9h+sEN1iwVJ+Jgxw==",
+      "iv": "0Z70ea6qCCf84Qnm",
+      "ct": "lOMLgGGgQGU3TCmjspcShN5af8QB",
+      "iterations": 100000
+    },
+    {
+      "id": 3,
+      "name": "Vachu",
+      "family": "F1",
+      "username": "vachu",
+      "salt": "62s/dL0qkaRUEdZa8ZMcUQ==",
+      "iv": "4rMBaZVi+IMUtO89",
+      "ct": "8lGCdq8PCnN21+lE4mliSAmYK0qw",
+      "iterations": 100000
+    },
+    {
+      "id": 4,
+      "name": "Rhemi",
+      "family": "F1",
+      "username": "rhemi",
+      "salt": "AYESFZP606WWGUlvhR489g==",
+      "iv": "llE+LtR+UOtvsSlW",
+      "ct": "t623+6Ftx0RpweGBbsF2Nu1PWRLI",
+      "iterations": 100000
+    },
+    {
+      "id": 5,
+      "name": "Deepa",
+      "family": "F2",
+      "username": "deepa",
+      "salt": "mgmoo3A0vqJbY+Bm9B4tAA==",
+      "iv": "MDQ/W0ULZXaQDknn",
+      "ct": "gsOMfzLZvd2d5iFFe+eEI1HMoxievg==",
+      "iterations": 100000
+    },
+    {
+      "id": 6,
+      "name": "Jebakumar",
+      "family": "F2",
+      "username": "jebakumar",
+      "salt": "PVRTm3VmmaL5JZk7XMHunA==",
+      "iv": "c61gvswTe9eiNDFd",
+      "ct": "X18bbUc2EieZmLI5BwjGV473/+oj",
+      "iterations": 100000
+    },
+    {
+      "id": 7,
+      "name": "Jonah",
+      "family": "F2",
+      "username": "jonah",
+      "salt": "JKUdwp7mb6V4LUDPnMdtWw==",
+      "iv": "L6nDvgBpoY97yUWN",
+      "ct": "HAxU0lnealuX31K/yql/hISWK0od",
+      "iterations": 100000
+    },
+    {
+      "id": 8,
+      "name": "Joshua",
+      "family": "F3",
+      "username": "joshua",
+      "salt": "8zbqIQ3NLtA1g+Cw5IHb+w==",
+      "iv": "2sKxV5loXbwLjHXk",
+      "ct": "XJwG04TXGLnsTDTwInNc5CBMoDOK",
+      "iterations": 100000
+    },
+    {
+      "id": 9,
+      "name": "Nissy",
+      "family": "F3",
+      "username": "nissy",
+      "salt": "Fv42y/979nzYZV5DTKobcQ==",
+      "iv": "Mn/OWvgcKcKGcz5k",
+      "ct": "Sp63AWtwWXZ+G5VqWQGFeVShUZGsIdb0CA==",
+      "iterations": 100000
+    },
+    {
+      "id": 10,
+      "name": "Bryce",
+      "family": "F3",
+      "username": "bryce",
+      "salt": "lEh43Pl/BasK138wbYuFOg==",
+      "iv": "6rrcw97nrd+puZCo",
+      "ct": "pO+u9zqdtTBM6/FuRRrvIszlKhtdag==",
+      "iterations": 100000
+    }
+  ]
+}
